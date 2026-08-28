@@ -184,14 +184,23 @@ learner's gender:
   and learner):
   - `خلّنا نجرِّبها مرة ثانية`
   - `نعيدها مع بعض`
-  - `تعال نشوف`
+  - `خلّنا نشوف` (replaces earlier `تعال نشوف` — `تعال` is a
+    masculine imperative and is **not** gender-neutral;
+    `تعالي` = feminine)
   - `نبدأ؟`
-- **Question forms with `ممكن` / verbal noun**:
+- **Question forms with `ممكن` / first-person plural verb**:
   - `ممكن نعيدها؟`
-  - `ممكن تكرار الجملة؟`
+  - `ممكن نعيد الجملة؟` (preferred over `ممكن تكرار الجملة؟`, which
+    is grammatical but less natural as tutor-conversational speech;
+    both remain `SYNTHESIZED_PRODUCT_RECOMMENDATION`, not attested
+    quotes)
+  - `نعيدها مرة ثانية؟`
 - **Compliment routed to the answer / object, not the learner**:
-  - `جوابك قريب` (agrees with `جواب`, masculine — no learner-gender
-    needed)
+  - `جوابك قريب` — the possessive suffix `ـك` is written identically
+    for both genders in undiacriticized text, and the adjective
+    `قريب` agrees with `جواب` (masculine noun), not with the
+    learner. Text-neutral in the tutor's written channel; the voice
+    stage would need to diacriticize this and is deferred (§2.3).
   - `الفكرة صح`
   - `الإجابة ممتازة`
 - **Verbless / nominal predicates**:
@@ -439,6 +448,17 @@ imperative claim are the largest deletions).
   `SYNTHESIZED_PRODUCT_RECOMMENDATION`, not attested quotes. §6.4.
 - **RESOLVED — `يا بطل` contradiction.** YELLOW / occasional only.
   §8.
+- **MICRO-FIX (SAUDI-WEB-01B).** In §4.1, removed `تعال نشوف` from
+  the gender-neutral cohortative list — `تعال` is a masculine
+  imperative (feminine: `تعالي`). Replaced with `خلّنا نشوف`.
+  Replaced `ممكن تكرار الجملة؟` with `ممكن نعيد الجملة؟` for more
+  natural tutor-conversational register (both remain
+  `SYNTHESIZED_PRODUCT_RECOMMENDATION`). Added a text-vs-voice note
+  on `جوابك قريب`: the possessive suffix is written identically for
+  both genders in undiacriticized text, but the voice stage would
+  need to diacriticize and is deferred (§2.3). §13.A Rule 8 was
+  reviewed and requires no change — it refers to the strategy in
+  §4 without listing specific example phrases.
 
 ---
 
